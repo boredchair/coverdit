@@ -2,6 +2,8 @@
 
 Mobile app (Expo) with an API on Cloudflare Workers, Neon Postgres, Stripe, and Sentry.
 
+New to the project? Start with [CONTRIBUTING.md](CONTRIBUTING.md) for the access, tools and secrets you need.
+
 ## Prerequisites
 - Node 20.12+
 - pnpm 9 (`corepack enable`)
