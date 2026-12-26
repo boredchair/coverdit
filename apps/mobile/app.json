@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Coverdit",
+    "slug": "coverdit",
+    "scheme": "coverdit",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.coverdit.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.coverdit.app"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

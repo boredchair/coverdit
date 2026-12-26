@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.wrangler/
+.expo/
+ios/
+android/
+*.log
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+.dev.vars
+apps/api/.dev.vars
+
+# Personal Claude Code overrides
+.claude/settings.local.json

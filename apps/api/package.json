@@ -1,0 +1,27 @@
+{
+  "name": "@coverdit/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
+  },
+  "dependencies": {
+    "@coverdit/shared": "workspace:*",
+    "@neondatabase/serverless": "^0.10.4",
+    "@sentry/cloudflare": "^9.0.0",
+    "drizzle-orm": "^0.36.0",
+    "hono": "^4.6.0",
+    "stripe": "^17.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "drizzle-kit": "^0.28.0",
+    "typescript": "^5.6.0",
+    "wrangler": "^3.90.0"
+  }
+}

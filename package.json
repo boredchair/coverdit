@@ -1,0 +1,20 @@
+{
+  "name": "coverdit",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "api:dev": "pnpm --filter @coverdit/api dev",
+    "api:deploy": "pnpm --filter @coverdit/api deploy",
+    "mobile:start": "pnpm --filter @coverdit/mobile start",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "typescript": "^5.6.0"
+  }
+}
